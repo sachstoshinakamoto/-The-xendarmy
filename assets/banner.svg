@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="t d">
+  <title id="t">THE XEND ARMY</title>
+  <desc id="d">Founder of AssetClaw. Web3 community builder on Asset Chain.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070B1F"/>
+      <stop offset="0.55" stop-color="#0E1A45"/>
+      <stop offset="1" stop-color="#16307A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.2" r="0.6">
+      <stop offset="0" stop-color="#4F7FFF" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#4F7FFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4F7FFF"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="20" fill="url(#grid)"/>
+  <rect width="1280" height="320" rx="20" fill="url(#glow)"/>
+
+  <!-- network motif -->
+  <g stroke="#7FA2FF" stroke-opacity="0.35" stroke-width="1.5" fill="none">
+    <path d="M960 70 L1060 130 L1170 90 M1060 130 L1100 230 L1210 250 M1100 230 L990 250 L960 70"/>
+  </g>
+  <g fill="#9DB8FF">
+    <circle cx="960" cy="70" r="5"/>
+    <circle cx="1060" cy="130" r="7" fill="#22D3EE"/>
+    <circle cx="1170" cy="90" r="4"/>
+    <circle cx="1100" cy="230" r="6"/>
+    <circle cx="1210" cy="250" r="4"/>
+    <circle cx="990" cy="250" r="5"/>
+  </g>
+
+  <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="72" y="96" fill="#9DB8FF" font-size="18" font-weight="600" letter-spacing="4">FOUNDER · BUILDER · COMMUNITY LEAD</text>
+    <text x="70" y="176" fill="#FFFFFF" font-size="72" font-weight="800" letter-spacing="2">THE XEND ARMY</text>
+    <rect x="72" y="198" width="120" height="5" rx="2.5" fill="url(#accent)"/>
+    <text x="72" y="248" fill="#D6E0FF" font-size="24" font-weight="500">Founder of AssetClaw · Building on Asset Chain, from Africa to the world</text>
+  </g>
+</svg>
